@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sewalem Yitayew | Front-End Developer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo"><img src="seww.jpg" width="100px" height="100px"></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-content">
+      <p class="greeting">Hello, I'm</p>
+      <h1>Sewalem Yitayew,</h1>
+      <h2>a front-end developer.</h2>
+      <p class="hero-desc">
+        I'm a third-year Computer Science student who builds clean, responsive websites with HTML, CSS and JavaScript.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">See my projects</a>
+        <a href="#contact" class="btn btn-outline">Contact me</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section bg-light">
+    <div class="container">
+      <h2 class="section-title">About me</h2>
+      <div class="about-grid">
+        <p class="about-text">
+          I study Computer Science and focus on front-end development. 
+          I enjoy turning designs into fast, accessible pages that work on phones and computers. 
+          I am looking for an internship where I can learn from a team and build real products.
+        </p>
+        <ul class="about-details">
+          <li><strong>Location:</strong> Debark, Amhara, Ethiopia</li>
+          <li><strong>Study:</strong> Computer Science, year 3</li>
+          <li><strong>Role:</strong> Front-end developer</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <p class="section-subtitle">Tools I use to build websites.</p>
+      <div class="skills-list">
+        <span class="skill-badge">HTML5</span>
+        <span class="skill-badge">CSS3</span>
+        <span class="skill-badge">JavaScript</span>
+        <span class="skill-badge">Responsive design</span>
+        <span class="skill-badge">Git &amp; GitHub</span>
+        <span class="skill-badge">React (learning)</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section bg-light">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <p class="section-subtitle">Worked project by me</p>
+      <div class="projects-grid">
+        
+        <article class="project-card">
+          <h3>Personal Portfolio</h3>
+          <p>A responsive one-page website that presents my skills and projects.</p>
+          <div class="tags">
+            <span>HTML</span>
+            <span>CSS</span>
+          </div>
+          <a href="https://github.com/sewalem12/my-portfolio">View project &rarr;</a>
+        </article>
+
+        <article class="project-card">
+          <h3>My Project</h3>
+          <p>Scientific Calculator, Bank Management System, Personal portfolio.</p>
+          <div class="tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+          <a href="https://github.com/sewalem12/bank-management-system">View project &rarr;</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="section">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+      <div class="education-card">
+        <h3>BSc in Computer Science</h3>
+        <p class="edu-meta">Third-year student &bull; DEBARK UNIVERSITY &bull; 2019 E.C.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section bg-light">
+    <div class="container contact-container">
+      <h2 class="section-title">Contact</h2>
+      <p class="contact-email">Email: <a href="mailto:gebire31@gmail.com">gebire31@gmail.com</a></p>
+      
+      <form class="contact-form">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required placeholder="Your Name" />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required placeholder="your.email@example.com" />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="3" required placeholder="Write your message..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Sewalem Yitayew. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
